@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Calculator Project
 
 This is a simple calculator program written in Python.
@@ -16,3 +17,7 @@ The calculator can:
 ## File
 
 - calc.py contains the Calc class and calculator methods.
+=======
+Calculator 
+## can add, subtract, multiply and divide
+>>>>>>> 2779ee5ff0ee46e6a831f061126b40ef16cf3ed0
