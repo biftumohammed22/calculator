@@ -1,0 +1,16 @@
+name: Check Style
+on: push
+
+jobs:
+  check-style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+      - name: Install pycodestyle
+        run: pip install pycodestyle
+      - name: Run style checker
+        run: pycodestyle calc.py
